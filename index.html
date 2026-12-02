@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus & Micro-Habits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="top-bar">
+            <h1>Focus Flow</h1>
+            <div class="streak-badge">🔥 <span id="streakCount">0</span> Day Streak</div>
+        </header>
+
+        <section class="timer-card">
+            <div class="mode-tabs">
+                <button class="mode-btn active" data-mode="focus" data-minutes="25">Focus (25m)</button>
+                <button class="mode-btn" data-mode="short" data-minutes="5">Short Break (5m)</button>
+                <button class="mode-btn" data-mode="long" data-minutes="15">Long Break (15m)</button>
+            </div>
+
+            <div class="timer-display" id="timerDisplay">25:00</div>
+
+            <div class="controls">
+                <button id="startPauseBtn" class="primary-btn">Start</button>
+                <button id="resetBtn" class="secondary-btn">Reset</button>
+            </div>
+
+            <div class="burnout-nudge" id="burnoutNudge">
+                Micro-break tip: Drink a glass of water or stretch your shoulders during your next 5m break.
+            </div>
+        </section>
+
+        <section class="checklist-card">
+            <div class="checklist-header">
+                <h2>Micro-Goals & Habits</h2>
+                <button id="clearDoneBtn" class="text-btn">Clear Completed</button>
+            </div>
+
+            <form id="goalForm" class="goal-form">
+                <input type="text" id="goalInput" placeholder="e.g., Read 5 pages, outline 1 paragraph..." required>
+                <button type="submit">Add</button>
+            </form>
+
+            <ul id="goalList" class="goal-list"></ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
